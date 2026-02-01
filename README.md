@@ -1,6 +1,5 @@
-# 🚀 From New User to Builder: Complete Beginner Guide to GenLayer
+# 🚀 Complete Beginner Guide to GenLayer
 
-> **An end-to-end beginner guide to join GenLayer, earn the Builder role, and deploy your first Intelligent Contract using GenLayer Studio.**
 
 <p align="center">
   <img width="1024" src="https://github.com/user-attachments/assets/694e025a-5b9d-4b42-b51d-bca6c7e3ee94" />
